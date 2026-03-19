@@ -12,7 +12,7 @@ A modern, responsive online dictionary built with React, connecting to the [dict
 - **Audio Pronunciation** – Click the speaker icon to hear how a word is pronounced
 - **Responsive Design** – Fully mobile-friendly layout with desktop and mobile breakpoints
 
-### Bonus Features ✨
+### Bonus Features 
 - **Clickable Synonyms & Antonyms** – Click any synonym or antonym to instantly search for that word
 - **Two-Column Layout** – Desktop view with results on left, search panel on right; collapses on mobile
 - **Multiple Meanings** – Tabbed interface for exploring different word definitions
